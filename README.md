@@ -14,7 +14,7 @@ This package was developed for the [Permafrost Discovery Gateway](https://permaf
 
 Cite this software as:
 
-> Robyn Thiessen-Bock, Juliet Cohen, Matt Jones, Lauren Walker, Rushiraj Nenuji, Alyona Kosobokova, Jim Regetz, Justin Kadi. 2026. Viz-3dtiles: Cesium 3D Tiling for Geospatial Visualization (version 1.1.0). Arctic Data Center. doi:10.18739/A2W669B4Q
+> Robyn Thiessen-Bock, Juliet Cohen, Matt Jones, Lauren Walker, Rushiraj Nenuji, Alyona Kosobokova, Jim Regetz, Justin Kadi. 2026. Viz-3dtiles: Cesium 3D Tiling for Geospatial Visualization (version 1.2.0). Arctic Data Center. doi:10.18739/A2W669B4Q
 
 ## Install via UV or pip
 
@@ -68,6 +68,24 @@ tile.from_file(filepath="~/my-data/lakes.shp")
 tileset = Cesium3DTileset(tiles=[tile])
 tileset.save_to="~/my-tilesets/lakes/"
 tileset.write_file()
+```
+
+## Explicit Operations
+
+Call functions directly with explicit paths; each returns its output paths:
+
+```python
+from pdg3dtiles import compose_tileset, convert_leaf
+
+convert_leaf("tile.gpkg", "tile.b3dm", "tile.json")
+compose_tileset(["child-a.json", "child-b.json"], "root.json")
+```
+
+The same operations are available as thin CLI subcommands:
+
+```bash
+python -m pdg3dtiles convert-leaf tile.gpkg tile.b3dm tile.json
+python -m pdg3dtiles compose-tileset root.json child-a.json child-b.json
 ```
 
 ## Demo

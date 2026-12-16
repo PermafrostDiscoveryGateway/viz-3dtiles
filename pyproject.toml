@@ -1,6 +1,6 @@
 [project]
 name = "pdg3dtiles"
-version = "1.1.0"
+version = "1.2.0"
 description = "A module that converts vector geometry files to Cesium 3D Tilesets"
 authors = [
     {name = "Robyn Thiessen-Bock", email = "thiessenbock@nceas.ucsb.edu"},
