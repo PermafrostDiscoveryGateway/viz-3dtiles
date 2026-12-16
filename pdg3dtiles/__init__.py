@@ -5,4 +5,4 @@ from .BoundingVolume import BoundingVolume, BoundingVolumeBox, BoundingVolumeReg
 from .TreeGenerator import *
 from .operations import compose_parent, compose_root, compose_tileset, convert_leaf
 
-__version__ = "1.1.0"
+__version__ = "1.2.0"

@@ -14,7 +14,7 @@ This package was developed for the [Permafrost Discovery Gateway](https://permaf
 
 Cite this software as:
 
-> Robyn Thiessen-Bock, Juliet Cohen, Matt Jones, Lauren Walker, Rushiraj Nenuji, Alyona Kosobokova, Jim Regetz, Justin Kadi. 2026. Viz-3dtiles: Cesium 3D Tiling for Geospatial Visualization (version 1.1.0). Arctic Data Center. doi:10.18739/A2W669B4Q
+> Robyn Thiessen-Bock, Juliet Cohen, Matt Jones, Lauren Walker, Rushiraj Nenuji, Alyona Kosobokova, Jim Regetz, Justin Kadi. 2026. Viz-3dtiles: Cesium 3D Tiling for Geospatial Visualization (version 1.2.0). Arctic Data Center. doi:10.18739/A2W669B4Q
 
 ## Install via UV or pip
 
